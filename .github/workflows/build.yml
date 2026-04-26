@@ -3,10 +3,13 @@ name: Nginx Docker-Image
 env:
   REGISTRY: ghcr.io
   IMAGE_NAME: mptr/nginx-autoindex
-  NGINX_BASE_VERSION: 1.29-alpine3.23-perl
+  NGINX_BASE_VERSION: 1.29-alpine3.23
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 jobs:
   build:
